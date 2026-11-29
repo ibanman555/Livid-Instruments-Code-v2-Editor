@@ -24,7 +24,11 @@ Click a knob center to edit its rotation, the surrounding ring to edit its LED r
 
 Choose **note** or **cc** and enter the desired number (0–127). With the LED lock enabled, the button LED follows its assignment. Click **save to device** to store the settings. For edited button assignments, the editor checks the controller’s readback before sending the save command. Wait for **Settings saved — controller acknowledged** before disconnecting.
 
-For a file backup, use **save settings to file → create file**. Use **load settings from file → Choose File** to load a saved preset. The **MIDI** tab shows incoming messages, and **MIDI log** exports a diagnostic log.
+For a file backup, use **save settings to file → create file → Click to Download**. Use **load settings from file → Choose File** to load a saved preset. The **MIDI** tab shows incoming messages, and **MIDI log** exports a diagnostic log.
+
+## Build the macOS app
+
+Run `./macos/build.sh` on a Mac with Go 1.25 or later, Python 3, and Xcode Command Line Tools. The script reuses the editor assets in the Windows v0.8 executable and writes the universal ZIP to `macos/dist/`.
 
 Based on the [original Livid Instruments Online Editor](https://github.com/LividInstruments/Livid-Online-Editor).
 
