@@ -4,6 +4,8 @@ An offline editor for the Livid Instruments Code v2 USB MIDI controller.
 
 **[Download the Windows x64 editor (.exe)](https://github.com/ibanman555/Livid-Instruments-Code-v2-Editor/raw/refs/heads/main/Code2-Offline-Editor-v0.8-Livid.exe)**
 
+**[Download the macOS v0.8.1 test build (.zip)](https://github.com/ibanman555/Livid-Instruments-Code-v2-Editor/raw/refs/heads/main/Code2-Offline-Editor-v0.8.1-macOS.zip)**
+
 ## Connect on Windows
 
 1. Connect the Code v2 over USB. Close any application holding its MIDI ports.
