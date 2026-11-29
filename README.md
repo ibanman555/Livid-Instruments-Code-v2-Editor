@@ -1,14 +1,22 @@
 # Livid Instruments Code v2 Offline Editor
 
-A single-file Windows editor for the Livid Instruments Code v2 USB MIDI controller. Version 0.8 includes the Livid icon and runs locally using Microsoft Edge.
+An offline editor for the Livid Instruments Code v2 USB MIDI controller.
 
 **[Download the Windows x64 editor (.exe)](https://github.com/ibanman555/Livid-Instruments-Code-v2-Editor/raw/refs/heads/main/Code2-Offline-Editor-v0.8-Livid.exe)**
 
-## Connect
+**[Download the macOS v0.8.1 test build (.zip)](https://github.com/ibanman555/Livid-Instruments-Code-v2-Editor/raw/refs/heads/main/Code2-Offline-Editor-v0.8.1-macOS.zip)**
+
+## Connect on Windows
 
 1. Connect the Code v2 over USB. Close any application holding its MIDI ports.
 2. Save the executable anywhere, including your Desktop, and double-click it. Microsoft Edge must be installed. The editor opens maximized and scales to the window.
 3. Allow MIDI and SysEx access if prompted. Select the Code v2 MIDI port and wait for **Code 2 settings loaded**. If the port list is empty, click **Enable MIDI**. After reconnecting USB, click **Reconnect** to read the settings again.
+
+## Connect on macOS
+
+The v0.8.1 Mac test build supports Apple Silicon and Intel on macOS 13 or later. With Chrome or Edge installed in Applications, unzip the download and open **Code 2 Offline Editor.app**. If macOS blocks the first launch, try opening the app once, then use **System Settings → Privacy & Security → Open Anyway**. [Apple’s steps to open the app](https://support.apple.com/en-us/102445)
+
+Connect the Code v2 over USB, click **Enable MIDI** if needed, then allow MIDI and SysEx access. Select the Code v2 under **MIDI out**. If the editor shows a separate **MIDI In** menu, select the Code v2 there too.
 
 ## Edit and save
 
